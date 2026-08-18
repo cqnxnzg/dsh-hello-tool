@@ -1,0 +1,6 @@
+- insert:
+    - id: hello-tool
+      name: dsh-hello-tool
+      config:
+        prefix: '你好'
+        defaultName: '朋友'
